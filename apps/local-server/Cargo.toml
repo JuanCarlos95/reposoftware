@@ -1,0 +1,27 @@
+[package]
+name = "local-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+chrono.workspace = true
+reqwest.workspace = true
+sha2.workspace = true
+hex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sqlx = { workspace = true, features = ["sqlite"] }
+sync-contract = { path = "../../crates/sync-contract" }
+tokio.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+transport = { path = "../../crates/transport" }
+uuid.workspace = true
+
+[dev-dependencies]
+central-server = { path = "../central-server" }
+rcgen = { version = "0.13", default-features = false, features = ["ring", "pem"] }

@@ -1,0 +1,26 @@
+[package]
+name = "central-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+chrono.workspace = true
+hex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+sqlx = { workspace = true, features = ["postgres"] }
+sync-contract = { path = "../../crates/sync-contract" }
+tokio.workspace = true
+transport = { path = "../../crates/transport" }
+tower-http.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+futures = "0.3"
+reqwest.workspace = true

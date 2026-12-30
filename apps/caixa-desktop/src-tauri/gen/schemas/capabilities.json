@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Janela principal do caixa. Só comandos próprios da aplicação; sem acesso amplo ao sistema.","local":true,"windows":["main"],"permissions":["core:default"]}}

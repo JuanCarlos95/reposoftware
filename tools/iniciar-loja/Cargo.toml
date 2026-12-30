@@ -1,0 +1,12 @@
+[package]
+name = "iniciar-loja"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Lançador do ambiente de desenvolvimento: sobe o PostgreSQL no Docker, o servidor central e o painel."
+
+[[bin]]
+name = "iniciar-loja"
+path = "src/main.rs"
+
+[dependencies]
